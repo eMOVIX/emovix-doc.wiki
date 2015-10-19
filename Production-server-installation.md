@@ -115,6 +115,12 @@ Then:
     mongo
     use emovix
     db.twitterStatus.createIndex( { "id": 1 }, { unique: true } )
+    db.twitterUser.createIndex( { "screen_name": 1}, { unique: true } )
+
+If the twitterUser index fails, run this command to remove duplicate entries:
+
+    var keys = {}; db.twitterUser.find().forEach(function(doc) { var key = doc.screen_name; if (keys[key]) { db.twitterUser.remove({_id: doc._id}); } else { keys[key] = true; } });
+
 
 ### Install Mongo Express
 
