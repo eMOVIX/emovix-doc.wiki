@@ -21,4 +21,19 @@ Remove specific fields from all the tweet documents:
 
     db.twitterStatus.update ( {}, {$unset: { "user.profile_use_background_image": "", "user.default_profile_image": "", "user.verified": "", "user.profile_image_url_https": "", "user.profile_sidebar_fill_color": "", "user.profile_text_color": "", "user.profile_sidebar_border_color": "", "user.id_str": "", "user.profile_background_color": "", "user.profile_background_image_url_https": "", "user.utc_offset": "", "user.profile_link_color": "", "user.profile_image_url": "", "user.following": "", "user.profile_background_image_url": "", "user.profile_background_tile": "", "user.notifications": "", "user.created_at": "", "user.contributors_enabled": "", "user.protected": "", "user.default_profile": "", "user.is_translator": ""} }, {multi: true} )
 
+Find tweets between two dates ([here](http://www.ruddwire.com/handy-code/date-to-millisecond-calculators/) to convert to milliseconds):
 
+    db.twitterStatus.count( { timestamp_ms: { $gte: "1443337200000", $lt: "1443376800000" } })
+
+Insert the results of a query to a new collection:
+
+    db.twitterStatus27S.insert(db.twitterStatus.find({"text": {$regex: ".*#27S.*"}}).toArray())
+
+A more efficient way to do that:
+
+```
+db.twitterStatus.aggregate( [
+    { $match: {"text": {$regex: ".*#27S.*"} } },
+    { $out : "twitterStatus27S" }
+] )
+```
