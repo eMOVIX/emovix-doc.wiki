@@ -19,6 +19,8 @@ db.twitterStatus.aggregate( [
 
 **Tweet count:** 1.068
 
+**Raw file:** [27S.json](https://raw.githubusercontent.com/eMOVIX/emovix-doc/master/catalan-elections/27S.json)
+
 ***
 
 Languages:
@@ -48,3 +50,25 @@ Languages:
 { "_id" : "fr", "count" : 78 }
 ```
 
+| Language Code 	| Language Name 	| # Tweets 	|
+|---------------	|---------------	|----------	|
+| es            	| Spanish       	| 673      	|
+| pt            	| Portuguese    	| 81       	|
+| fr            	| French        	| 78       	|
+| en            	| English       	| 66       	|
+| und           	| Undefined     	| 50       	|
+| it            	| Italian       	| 37       	|
+| ro            	| Romanian      	| 26       	|
+| ht            	| Haitian       	| 11       	|
+| fi            	| Finnish       	| 10       	|
+| sl            	| Slovenian     	| 8        	|
+| et            	| Estonian      	| 8        	|
+| no            	| Norwegian     	| 7        	|
+| hu            	| Hungarian     	| 5        	|
+| de            	| German        	| 2        	|
+| cy            	| Welsh         	| 1        	|
+| bs            	| Bosnian       	| 1        	|
+| vi            	| Vietnamese    	| 1        	|
+| hr            	| Croatian      	| 1        	|
+| sk            	| Slovak        	| 1        	|
+| pl            	| Polish        	| 1        	|
