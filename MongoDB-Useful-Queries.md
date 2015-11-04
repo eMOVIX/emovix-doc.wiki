@@ -37,3 +37,7 @@ db.twitterStatus.aggregate( [
     { $out : "twitterStatus27S" }
 ] )
 ```
+
+Export a collection to CSV format:
+
+    mongoexport --type=csv -d emovix -c twitterStatusCatalanElectionsFiltered -f "id","text","coordinates","timestamp_ms","entities.hashtags","user.id","user.location","user.screen_name","user.name" -o 27S.csv
