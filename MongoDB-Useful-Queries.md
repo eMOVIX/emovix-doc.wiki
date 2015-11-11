@@ -41,3 +41,12 @@ db.twitterStatus.aggregate( [
 Export a collection to CSV format:
 
     mongoexport --type=csv -d emovix -c twitterStatusCatalanElectionsFiltered -f "id","text","coordinates","timestamp_ms","entities.hashtags","user.id","user.location","user.screen_name","user.name" -o 27S.csv
+
+
+Create a geospatial index:
+
+    db.twitterStatus.createIndex( { coordinates: "2dsphere" } )
+
+Query a geospatial index:
+
+    db.twitterStatus.find( { coordinates: { $near: { $geometry: { type: "Point", coordinates: [2.1639, 41.389] }, $maxDistance: 1000 } } } )
