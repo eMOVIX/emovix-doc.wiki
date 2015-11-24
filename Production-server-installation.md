@@ -58,15 +58,22 @@ If restarting the service returns an error, try:
 
 The logs should give you a hint of what is going wrong. Probably it can be due to not having the Apache server installed.
 
-## Install Oracle Java JRE
+## Install Oracle Java Server JRE (as root)
 
-    cd ~
+    mkdir /usr/java
+    cd /usr/java
     wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" \
-    "http://download.oracle.com/otn-pub/java/jdk/8u60-b27/jre-8u60-linux-x64.rpm"
-
-    sudo yum localinstall jre-8u60-linux-x64.rpm
-
-    sudo rm jre-8u60-linux-x64.rpm
+    "http://download.oracle.com/otn-pub/java/jdk/8u66-b17/server-jre-8u66-linux-x64.tar.gz"
+    tar zxvf server-jre-8u66-linux-x64.tar.gz
+    chown root:root -R jdk1.8.0_66/
+    rm server-jre-8u66-linux-x64.tar.gz
+    ln -s /usr/java/jdk1.8.0_66/ latest
+    ln -s /usr/java/latest default
+    alternatives --install /usr/bin/java java /usr/java/default/bin/java 20000
+    alternatives --install /usr/bin/javac javac /usr/java/default/bin/javac 20000
+    alternatives --install /usr/bin/jar jar /usr/java/default/bin/jar 20000
+    cd
+    java -version
 
 ## Install Apache Tomcat 8
 
