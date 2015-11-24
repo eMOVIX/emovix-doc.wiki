@@ -159,30 +159,29 @@ If the twitterUser index fails, run this command to remove duplicate entries:
 
     var keys = {}; db.twitterUser.find().forEach(function(doc) { var key = doc.screen_name; if (keys[key]) { db.twitterUser.remove({_id: doc._id}); } else { keys[key] = true; } });
 
-
-### Install Mongo Express
-
-[Mongo Express](https://www.npmjs.com/package/mongo-express) is a GUI for MongoDB.
-
-    sudo yum -y install python-pip
-    sudo yum install nodejs
-    sudo yum install npm
-    sudo yum install git
-    sudo npm install -g forever
-
-    npm install mongo-express
-    cd node_modules/mongo-express/
-    forever start app.js
-
 # Python
 
     sudo yum -y install python-pip
-    sudo yum install python-devel
+    sudo yum -y install nodejs
+    sudo yum -y install npm
+    sudo yum -y install git
+    sudo yum -y install python-devel
 
 Remove Insecure Platform Warning:
 
     sudo pip install requests==2.5.3
 
+### Install Mongo Express
+
+[Mongo Express](https://www.npmjs.com/package/mongo-express) is a GUI for MongoDB.
+
+    sudo mkdir /opt/emovix
+    sudo chown emovix:emovix emovix/
+    cd /opt/emovix/
+    sudo npm -g install npm
+    npm install mongo-express
+    cd node_modules/mongo-express/
+    forever start app.js
 # Install eMOVIX applications
 
     sudo yum -y install git
