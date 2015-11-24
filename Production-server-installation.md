@@ -1,5 +1,10 @@
 ## CentOS settings
 
+### Add a new user account
+
+    sudo useradd emovix
+    sudo passwd emovix
+
 Based on CentOS minimal install.
 
 ```
