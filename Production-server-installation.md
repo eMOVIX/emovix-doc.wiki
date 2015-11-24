@@ -11,6 +11,13 @@ sudo yum groupinstall "Base"
 
     sudo sestatus
     sudo vim /etc/sysconfig/selinux
+
+Change the line ```SELINUX=enforcing``` to:
+
+    SELINUX=disabled
+
+Then reboot the server:
+
     sudo reboot
 
 ### Disable firewall
