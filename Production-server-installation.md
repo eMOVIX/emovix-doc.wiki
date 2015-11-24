@@ -184,9 +184,6 @@ Remove Insecure Platform Warning:
 
 # Install eMOVIX applications
 
-    sudo yum -y install git
-    sudo mkdir /opt/emovix
-    sudo chown -R jordi:jordi /opt/emovix/
     cd /opt/emovix
     git clone https://github.com/eMOVIX/emovix-twitter-streaming.git
     git clone https://github.com/eMOVIX/emovix-twitter-search.git
