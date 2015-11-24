@@ -1,9 +1,13 @@
 ## CentOS settings
 
-### Add a new user account
+### Add a new user account (as root)
 
     sudo useradd emovix
     sudo passwd emovix
+
+Grant admin privileges to the user:
+
+    gpasswd -a emovix wheel
 
 Based on CentOS minimal install.
 
