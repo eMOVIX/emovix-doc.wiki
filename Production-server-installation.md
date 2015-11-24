@@ -181,7 +181,7 @@ Remove Insecure Platform Warning:
     sudo npm -g install npm
     npm install mongo-express
     cd node_modules/mongo-express/
-    forever start app.js
+
 # Install eMOVIX applications
 
     sudo yum -y install git
