@@ -154,6 +154,7 @@ Then:
     db.twitterUser.createIndex( { "screen_name": 1}, { unique: true } )
     db.twitterUserMonitor.createIndex( { "screen_name": 1 }, { unique: true } )
     db.twitterUserSnapshot.createIndex( { "screen_name": 1 } )
+    db.twitterStatus.createIndex( { coordinates: "2dsphere" } )
 
 If the twitterUser index fails, run this command to remove duplicate entries:
 
