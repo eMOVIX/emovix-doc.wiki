@@ -24,7 +24,7 @@ Then reboot the server:
 
     sudo systemctl disable firewalld
 
-### Install fail2ban
+### Install fail2ban (optional)
 
 Fail2ban prevents SSH brute-force attacks.
 
@@ -42,6 +42,12 @@ Change the line ```enabled = false``` to:
 And save the file. Then restart the service:
 
     sudo systemctl restart fail2ban.service
+
+If restarting the service returns an error, try:
+
+    /usr/bin/fail2ban-client -v -v start
+
+The logs should give you a hint of what is going wrong. Probably it can be due to not having the Apache server installed.
 
 ## Install Oracle Java JRE
 
