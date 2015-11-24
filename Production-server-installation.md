@@ -146,6 +146,16 @@ Then:
     # To start MongoDB at system startup
     sudo chkconfig mongod on
 
+### Remove mongo warnings
+
+Add these lines to the ```/etc/security/limits.conf`` file:
+
+    mongod          soft    nproc           64000
+    mongod          soft    nofile          64000
+
+Reboot the machine.
+
+
 ### Create unique index
 
     mongo
