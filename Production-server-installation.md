@@ -28,12 +28,19 @@ Then reboot the server:
 
 Fail2ban prevents SSH brute-force attacks.
 
-    sudo yum install epel-release
-    sudo yum update
     sudo yum install fail2ban -y
-    # To configure the fail2ban properties:
+
+To configure the fail2ban properties:
+
     sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
     sudo vim /etc/fail2ban/jail.local
+
+Change the line ```enabled = false``` to:
+
+    enabled = true
+
+And save the file. Then restart the service:
+
     sudo systemctl restart fail2ban.service
 
 ## Install Oracle Java JRE
