@@ -303,6 +303,8 @@ Add these lines at the end of the file:
     [program:emovix_twitter_streaming]
     directory=/opt/emovix/emovix-twitter-streaming
     command=/usr/bin/python emovix_twitter_streaming.py
+    # Use this command instead if using virtualenv:
+    # command=/opt/emovix/emovix-twitter-streaming/venv/bin/python emovix_twitter_streaming.py
     autostart=true
     autorestart=unexpected
     redirect_stderr=True
