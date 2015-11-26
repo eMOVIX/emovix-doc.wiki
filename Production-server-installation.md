@@ -193,6 +193,17 @@ Remove Insecure Platform Warning:
     sudo npm -g install npm
     npm install mongo-express
     cd node_modules/mongo-express/
+    mv config.default.js config.js
+    vim config.js
+
+Modify these lines to add desired user and password:
+
+```
+  basicAuth: {
+    username: process.env.ME_CONFIG_BASICAUTH_USERNAME || 'myuser',
+    password: process.env.ME_CONFIG_BASICAUTH_PASSWORD || 'mypassword'
+  },
+```
 
 # Install eMOVIX applications
 
