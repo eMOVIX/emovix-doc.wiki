@@ -177,6 +177,7 @@ If the twitterUser index fails, run this command to remove duplicate entries:
     sudo yum -y install npm
     sudo yum -y install git
     sudo yum -y install python-devel
+    sudo pip install virtualenv
 
 Remove Insecure Platform Warning:
 
