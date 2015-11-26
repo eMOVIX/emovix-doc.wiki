@@ -29,9 +29,24 @@ Then reboot the server:
 
     sudo reboot
 
-### Disable firewall
+### Disable firewall (optional)
 
     sudo systemctl disable firewalld
+
+### Add iptables-services to manage firewall (optional)
+
+    systemctl stop firewalld
+    systemctl mask firewalld
+    sudo yum install iptables-services
+    systemctl enable iptables
+    # Open the desired ports and add the desired rules
+    sudo iptables -A INPUT -p tcp -m tcp --dport 80 -j ACCEPT
+    sudo iptables -A INPUT -p tcp -m tcp --dport 8081 -j ACCEPT
+    sudo service iptables save
+    # Or:
+    #sudo iptables-save | sudo tee /etc/sysconfig/iptables
+    sudo systemctl restart iptables
+
 
 ### Install fail2ban (optional)
 
