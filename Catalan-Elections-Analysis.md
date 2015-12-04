@@ -72,3 +72,38 @@ Languages:
 | hr            	| Croatian      	| 1        	|
 | sk            	| Slovak        	| 1        	|
 | pl            	| Polish        	| 1        	|
+
+
+## Distribution of tweets grouped by day
+
+### Map function
+
+```
+function map_groupDay() {
+    // Turn ObjectId --> ISODate
+    var date = this._id.getTimestamp();
+    // Format the date however you want
+    var year = date.getFullYear();
+    var month = date.getMonth();
+    var day = date.getDate();
+
+    // Yields date string as key, 1 as value
+    emit(year+"-"+month+"-"+day, 1);
+}
+```
+
+### Reduce function
+
+```
+function reduce_groupDay(keys, values) {
+    var result = 0;
+    values.forEach(function (value) {result += 1;});
+    return {"date":keys, "docs":result};
+}
+```
+
+### Execution
+
+```
+db.twitterStatus.mapReduce( map_groupDay, reduce_groupDay, { out: "27S_tweetsPerDay" } )
+```
