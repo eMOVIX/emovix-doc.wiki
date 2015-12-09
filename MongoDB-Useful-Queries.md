@@ -4,6 +4,9 @@ Get all Tweets detected as Catalan:
 
     db.twitterStatus.find ( { "language_detections.language": "ca" } )
 
+Get all Tweets with a specific substring in their text:
+
+    db.twitterStatus20D.find( { "text" : { $regex: ".*#SomRepública.*" } } )
 
 Get a list of all the tweet languages and the number of tweets for each one:
 
