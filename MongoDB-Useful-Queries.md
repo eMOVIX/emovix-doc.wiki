@@ -57,3 +57,27 @@ Create a geospatial index:
 Query a geospatial index:
 
     db.twitterStatus.find( { coordinates: { $near: { $geometry: { type: "Point", coordinates: [2.1639, 41.389] }, $maxDistance: 1000 } } } )
+
+
+Get documents with specific keywords:
+
+```
+db.twitterStatus.aggregate(
+[
+  { $match:
+    { "text":
+      { $in:
+        [
+          /.*europa.*/i, /.*identitat.*/i, /.*llengua.*/i, /.*anglès.*/i, 
+          /.*.universitat*/i, /.*erasmus.*/i, /.*estudis.*/i, 
+          /.*catalunya.*/i, /.*turista.*/i, /.*resident.*/i, 
+          /.*immigrant.*/i, /.*europe.*/i, /.*identity.*/i, /.*language.*/i, 
+          /.*english.*/i, /.*university.*/i, /.*studies.*/i, 
+          /.*catalonia.*/i, /.*tourist.*/i, /.*resident.*/i
+        ]
+      }
+    }
+  },
+  { $out: "twitterStatusIdentity" }
+])
+```
