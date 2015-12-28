@@ -8,16 +8,11 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00:
 
 All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag:
 
-    db.twitterStatus20D.count( { timestamp_ms: { $gte: "1449183600000", $lt: "1450479600000" }, text: { $regex: ".*#20D.*" } } )
+        db.twitterStatus20D.count( { timestamp_ms: { $gte: "1449183600000", $lt: "1450479600000" }, text: { $regex: ".*#20D.*", $options: "i" } } )
 
 **Result: 563.285**
 
 ## PP-related hashtags
-
-    db.twitterStatus20D.count( { timestamp_ms: { $gte: "1449183600000", $lt: "1450479600000" }, text: { $regex: ".*#YoVotoPP.*" } } )
-    db.twitterStatus20D.count( { timestamp_ms: { $gte: "1449183600000", $lt: "1450479600000" }, text: { $regex: ".*#VotaPP.*" } } )
-    db.twitterStatus20D.count( { timestamp_ms: { $gte: "1449183600000", $lt: "1450479600000" }, text: { $regex: ".*#EmpleoEnSerio.*" } } )
-
 
 |Hashtag|Count	|
 |---	|---	|
@@ -32,8 +27,8 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag
 |---	|---	|
 |#PSOE|186918|
 |#OrgulloSocialista|11215|
-|#FemForaRajoy||
-|#SomLaSolucio||
+|#FemForaRajoy|4461|
+|#SomLaSolucio|3000|
 |#UnFuturoParaLaMayoría|14.891|
 |#ElCambioqueUne|2847|
 |#VOTAPSOE||
