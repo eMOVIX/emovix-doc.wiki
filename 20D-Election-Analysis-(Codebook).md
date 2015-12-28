@@ -21,10 +21,10 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag
 
 |Hashtag|Count	|
 |---	|---	|
-|#YoVotoPP|49.339|
-|#VotaPP|60.736|
-|#EmpleoEnSerio|1.615|
-|#PP   	|94.140	|
+|#YoVotoPP|60869|
+|#VotaPP|70514|
+|#EmpleoEnSerio|1650|
+|#PP   	|105242|
 
 ## PSOE-related hashtags
 
