@@ -30,8 +30,8 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag
 
 |Hashtag|Count	|
 |---	|---	|
-|#PSOE|170.736|
-|#OrgulloSocialista|10.254|
+|#PSOE|186918|
+|#OrgulloSocialista|11215|
 |#FemForaRajoy||
 |#SomLaSolucio||
 |#UnFuturoParaLaMayoría|14.891|
