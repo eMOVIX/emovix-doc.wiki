@@ -15,13 +15,13 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag
 ## PP-related hashtags
 
     db.twitterStatus20D.count( { timestamp_ms: { $gte: "1449183600000", $lt: "1450479600000" }, text: { $regex: ".*#YoVotoPP.*" } } )
-
-**Result: 49.339**
-
     db.twitterStatus20D.count( { timestamp_ms: { $gte: "1449183600000", $lt: "1450479600000" }, text: { $regex: ".*#VotaPP.*" } } )
-
-**Result: 60.736**
-
     db.twitterStatus20D.count( { timestamp_ms: { $gte: "1449183600000", $lt: "1450479600000" }, text: { $regex: ".*#EmpleoEnSerio.*" } } )
 
-**Result: 1.615**
+
+|Hashtag|Count	|
+|---	|---	|
+|#YoVotoPP|49.339|
+|#VotaPP|60.736|
+|#EmpleoEnSerio|1.615|
+|#PP   	|94.140	|
