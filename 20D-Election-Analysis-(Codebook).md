@@ -49,8 +49,16 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag
 
 ## Podemos-related hashtags
 
+|Hashtag|Count	|
+|---	|---	|
 |#UNPAISCONTIGO|31096|
 |#LeyDeImpunidad|7161|
 |#Podemos|312508|
-|#Unpaiscontigo||
-|#Unpaíscontigo||
+|#Unpaiscontigo|31096|
+|#Unpaíscontigo|8001|
+
+## Democràcia i llibertat hashtags
+
+|Hashtag|Count	|
+|---	|---	|
+|#possible||
