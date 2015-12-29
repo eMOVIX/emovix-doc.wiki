@@ -68,3 +68,37 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag
 |Hashtag|Count	|
 |---	|---	|
 |#SomRepública|11622|
+
+
+
+# All words via Map / Reduce
+
+```
+var map = function() {  
+    var text = this.text;
+    if (text) { 
+        // quick lowercase to normalize per your requirements
+        text = text.toLowerCase().split(" "); 
+        for (var i = text.length - 1; i >= 0; i--) {
+            // might want to remove punctuation, etc. here
+            if (text[i])  {      // make sure there's something
+               emit(text[i], 1); // store a 1 for each word
+            }
+        }
+    }
+};
+```
+
+```
+var reduce = function( key, values ) {    
+    var count = 0;    
+    values.forEach(function(v) {            
+        count +=v;    
+    });
+    return count;
+}
+```
+
+```
+> db.twitterStatus20D.mapReduce(map, reduce, {out: "20D_word_count"})
+```
