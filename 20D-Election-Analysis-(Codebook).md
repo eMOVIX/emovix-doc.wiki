@@ -76,7 +76,7 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag
 ```
 var map = function() {  
     var text = this.text;
-    if (text) { 
+    if(timestamp_ms >= 1449183600000 && timestamp_ms <= 1450479600000 && text)
         // quick lowercase to normalize per your requirements
         text = text.toLowerCase().split(" "); 
         for (var i = text.length - 1; i >= 0; i--) {
@@ -96,7 +96,7 @@ var reduce = function( key, values ) {
         count +=v;    
     });
     return count;
-}
+};
 ```
 
 ```
