@@ -40,4 +40,17 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag
 
 |Hashtag|Count	|
 |---	|---	|
-|#AlbertRivera||
+|#AlbertRivera|7328|
+|#RutaCiudadana|13822|
+|#ConIlusion|9331|
+|#Ilusión|6671|
+|#AlbertPresidente|36697|
+|#IlusionNaranja|10601|
+
+## Podemos-related hashtags
+
+|#UNPAISCONTIGO|31096|
+|#LeyDeImpunidad|7161|
+|#Podemos|312508|
+|#Unpaiscontigo||
+|#Unpaíscontigo||
