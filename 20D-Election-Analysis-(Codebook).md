@@ -103,3 +103,7 @@ var reduce = function( key, values ) {
 ```
 > db.twitterStatus20D.mapReduce(map, reduce, {out: "20D_word_count"})
 ```
+
+Get the most used ones:
+
+    db['20D_word_count'].find().sort( { "value": -1 } ).limit( 100 )
