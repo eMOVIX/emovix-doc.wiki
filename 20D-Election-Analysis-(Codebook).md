@@ -107,3 +107,7 @@ var reduce = function( key, values ) {
 Get the most used ones:
 
     db['20D_word_count'].find().sort( { "value": -1 } ).limit( 100 )
+
+Get tweets with coordinates that mention a specific hashtag:
+
+    db.twitterStatus20D.aggregate ( [ { $match: { timestamp_ms: { $gte: "1449183600000", $lt: "1450479600000" }, coordinates: { $ne: null }, text: { $regex: ".*#RescataMiVoto.*", $options: "i" } } }, { $out: "20D_coordinates_RescataMiVoto" } ] )
