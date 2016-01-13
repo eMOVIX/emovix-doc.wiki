@@ -74,9 +74,9 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag
 
 |Hashtag|Count|
 |---|---|
-|RescataMiVoto||
+|RescataMiVoto|2780|
 |NOalVotoRogado|324|
-|#ValoraTuVoto||
+|ValoraTuVoto||
 |#VotoRogadoVotoRobado||
 
 
