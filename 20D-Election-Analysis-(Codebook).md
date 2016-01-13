@@ -79,6 +79,8 @@ All tweets from Dec 4 00:00:00 until Dec 18 24:00:00 containing the #20D hashtag
 |ValoraTuVoto|27|
 |VotoRogadoVotoRobado|1100|
 
+*rogado* --> 8125
+
 
 # All words via Map / Reduce
 
