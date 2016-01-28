@@ -161,6 +161,13 @@ Then:
     # To start MongoDB at system startup
     sudo chkconfig mongod on
 
+### Add user authentication
+
+https://docs.mongodb.org/manual/tutorial/enable-authentication/
+
+https://docs.mongodb.org/manual/tutorial/manage-users-and-roles/
+
+
 ### Remove mongo warnings
 
 Add these lines to the ```/etc/security/limits.conf`` file:
