@@ -75,31 +75,31 @@ The logs should give you a hint of what is going wrong. Probably it can be due t
 
 ## Install Oracle Java Server JRE (as root)
 
-    mkdir /usr/java
+    sudo mkdir /usr/java
     cd /usr/java
-    wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" \
-    "http://download.oracle.com/otn-pub/java/jdk/8u66-b17/server-jre-8u66-linux-x64.tar.gz"
-    tar zxvf server-jre-8u66-linux-x64.tar.gz
-    chown root:root -R jdk1.8.0_66/
-    rm server-jre-8u66-linux-x64.tar.gz
-    ln -s /usr/java/jdk1.8.0_66/ latest
+    sudo wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" \
+    "http://download.oracle.com/otn-pub/java/jdk/8u72-b15/server-jre-8u72-linux-x64.tar.gz"
+    sudo tar zxvf server-jre-8u72-linux-x64.tar.gz
+    sudo chown root:root -R jdk1.8.0_72/
+    sudo rm server-jre-8u66-linux-x64.tar.gz
+    ln -s /usr/java/jdk1.8.0_72/ latest
     ln -s /usr/java/latest default
-    alternatives --install /usr/bin/java java /usr/java/default/bin/java 20000
-    alternatives --install /usr/bin/javac javac /usr/java/default/bin/javac 20000
-    alternatives --install /usr/bin/jar jar /usr/java/default/bin/jar 20000
+    sudo alternatives --install /usr/bin/java java /usr/java/default/bin/java 20000
+    sudo alternatives --install /usr/bin/javac javac /usr/java/default/bin/javac 20000
+    sudo alternatives --install /usr/bin/jar jar /usr/java/default/bin/jar 20000
     cd
     java -version
 
 ## Install Apache Tomcat 8
 
     cd /opt
-    wget http://ftp.cixug.es/apache/tomcat/tomcat-8/v8.0.26/bin/apache-tomcat-8.0.26.tar.gz
-    tar xzf apache-tomcat-8.0.26.tar.gz
+    sudo wget http://ftp.cixug.es/apache/tomcat/tomcat-9/v9.0.0.M1/bin/apache-tomcat-9.0.0.M1.tar.gz
+    sudo tar xzf apache-tomcat-8.0.26.tar.gz
 
     echo "export CATALINA_HOME=\"/opt/apache-tomcat-8.0.26\"" >> ~/.bashrc
     source ~/.bashrc
 
-    cd /opt/apache-tomcat-8.0.26
+    cd /opt/apache-tomcat-9.0.0.M1
     ./bin/startup.sh
 
 ### Setup user accounts
