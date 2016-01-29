@@ -35,10 +35,10 @@ Then reboot the server:
 
 ### Add iptables-services to manage firewall (optional)
 
-    systemctl stop firewalld
-    systemctl mask firewalld
+    sudo systemctl stop firewalld
+    sudo systemctl mask firewalld
     sudo yum install iptables-services
-    systemctl enable iptables
+    sudo systemctl enable iptables
     # Open the desired ports and add the desired rules
     sudo iptables -A INPUT -p tcp -m tcp --dport 80 -j ACCEPT
     sudo iptables -A INPUT -p tcp -m tcp --dport 8081 -j ACCEPT
