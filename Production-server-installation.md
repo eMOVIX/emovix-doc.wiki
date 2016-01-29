@@ -271,6 +271,8 @@ Modify these lines to add desired user and password:
   },
 ```
 
+Modify the baseURL config parameter to ``/mongo`` if using nginx.
+
 # Install eMOVIX applications
 
     cd /opt/emovix
