@@ -254,7 +254,7 @@ Remove Insecure Platform Warning:
 [Mongo Express](https://www.npmjs.com/package/mongo-express) is a GUI for MongoDB.
 
     sudo mkdir /opt/emovix
-    sudo chown emovix:emovix emovix/
+    sudo chown emovix:emovix /opt/emovix/
     cd /opt/emovix/
     sudo npm -g install npm
     npm install mongo-express
