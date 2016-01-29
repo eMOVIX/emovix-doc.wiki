@@ -175,6 +175,35 @@ https://docs.mongodb.org/manual/tutorial/manage-users-and-roles/
 
 ### Remove mongo warnings
 
+For this warning:
+
+```
+** WARNING: Readahead for /var/lib/mongo is set to 4096KB
+**          We suggest setting it to 256KB (512 sectors) or less
+**          http://dochub.mongodb.org/core/readahead
+```
+
+Add this line in the 'start' section of the ``/etc/init.d/mongod `` file:
+
+    blockdev --setra 256 /dev/sda1
+
+For this warning:
+
+```
+** WARNING: /sys/kernel/mm/transparent_hugepage/enabled is 'always'.
+**        We suggest setting it to 'never'
+** WARNING: /sys/kernel/mm/transparent_hugepage/defrag is 'always'.
+**        We suggest setting it to 'never'
+```
+
+Follow this guide: https://docs.mongodb.org/manual/tutorial/transparent-huge-pages/
+
+For this warning:
+
+```
+** WARNING: soft rlimits too low. rlimits set to 4096 processes, 64000 files. Number of processes should be at least 32000 : 0.5 times number of files.
+```
+
 Add these lines to the ```/etc/security/limits.conf`` file:
 
     mongod          soft    nproc           64000
