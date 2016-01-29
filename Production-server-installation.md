@@ -358,6 +358,17 @@ Add these lines at the end of the file:
     supervisor> add mongo_express
     supervisor> status
 
+## Fixing supervisorctl errors
+
+Error:
+
+    unix:///tmp/supervisor.sock no such file
+
+Fix:
+
+    sudo service supervisord restart
+
+
 # Install Nginx
 
     sudo yum install nginx
