@@ -167,6 +167,11 @@ https://docs.mongodb.org/manual/tutorial/enable-authentication/
 
 https://docs.mongodb.org/manual/tutorial/manage-users-and-roles/
 
+### Login with a user to mongo
+
+    mongo emovix --username emovix --password
+
+
 
 ### Remove mongo warnings
 
