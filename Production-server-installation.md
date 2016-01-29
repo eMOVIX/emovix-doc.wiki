@@ -204,7 +204,7 @@ For this warning:
 ** WARNING: soft rlimits too low. rlimits set to 4096 processes, 64000 files. Number of processes should be at least 32000 : 0.5 times number of files.
 ```
 
-Add these lines to the ```/etc/security/limits.conf`` file:
+Add these lines to the ``/etc/security/limits.conf`` file:
 
     mongod          soft    nproc           64000
     mongod          soft    nofile          64000
