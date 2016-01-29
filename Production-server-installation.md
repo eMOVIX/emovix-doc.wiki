@@ -388,6 +388,15 @@ Add these lines at the end of the file:
     autorestart=unexpected
     redirect_stderr=True
 
+    sudo vim /etc/supervisord.d/emovix_twitter_detectlang.conf
+
+    [program:emovix_twitter_detectlang]
+    directory=/opt/emovix/emovix-twitter-detectlang
+    command=/opt/emovix/emovix-twitter-detectlang/venv/bin/python emovix-twitter-detectlang.py
+    autostart=true
+    autorestart=unexpected
+    redirect_stderr=True
+
     sudo vim /etc/supervisord.d/mongo_express.conf
 
     [program:mongo_express]
