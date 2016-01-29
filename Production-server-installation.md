@@ -1,5 +1,14 @@
 ## CentOS settings
 
+### Add NTP for date sync
+
+    sudo yum install ntp
+    sudo chkconfig ntpd on
+    sudo ntpdate time.apple.com
+
+    sudo mv /etc/localtime /etc/localtime.bak
+    sudo ln -s /usr/share/zoneinfo/Europe/Madrid /etc/localtime
+
 ### Add a new user account (as root)
 
     sudo useradd emovix
