@@ -231,6 +231,7 @@ Reboot the machine.
     db.twitterUserSnapshot.createIndex( { "screen_name": 1 } )
     db.twitterStatus.createIndex( { coordinates: "2dsphere" } )
     db.twitterStatus.createIndex( { "timestamp_ms": 1 } )
+    db.twitterStatus.createIndex( { "language_detections.language": 1 } )
 
 If the twitterUser index fails, run this command to remove duplicate entries:
 
