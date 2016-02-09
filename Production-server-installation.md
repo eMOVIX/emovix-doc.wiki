@@ -398,6 +398,16 @@ Add these lines at the end of the file:
     autorestart=unexpected
     redirect_stderr=True
 
+
+    sudo vim /etc/supervisord.d/emovix_twitter_geocoding.conf
+
+    [program:emovix_twitter_geocoding]
+    directory=/opt/emovix/emovix-twitter-geocoding
+    command=/opt/emovix/emovix-twitter-geocoding/venv/bin/python emovix_twitter_geocoding.py
+    autostart=true
+    autorestart=unexpected
+    redirect_stderr=True
+
     sudo vim /etc/supervisord.d/mongo_express.conf
 
     [program:mongo_express]
