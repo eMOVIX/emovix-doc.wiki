@@ -221,17 +221,27 @@ Add these lines to the ``/etc/security/limits.conf`` file:
 Reboot the machine.
 
 
-### Create unique index
+### Create MongoDB indexes
 
     mongo
     use emovix
     db.twitterStatus.createIndex( { "id": 1 }, { unique: true } )
-    db.twitterUser.createIndex( { "screen_name": 1}, { unique: true } )
-    db.twitterUserMonitor.createIndex( { "screen_name": 1 }, { unique: true } )
-    db.twitterUserSnapshot.createIndex( { "screen_name": 1 } )
-    db.twitterStatus.createIndex( { coordinates: "2dsphere" } )
     db.twitterStatus.createIndex( { "timestamp_ms": 1 } )
+    db.twitterStatus.createIndex( { coordinates: "2dsphere" } )
     db.twitterStatus.createIndex( { "language_detections.language": 1 } )
+
+    db.twitterUser.createIndex( { "screen_name": 1}, { unique: true } )
+
+    db.twitterUserMonitor.createIndex( { "screen_name": 1 }, { unique: true } )
+
+    db.twitterUserSnapshot.createIndex( { "screen_name": 1 } )
+
+    db.uk_twitterStatus.createIndex( { "id": 1 }, { unique: true } )
+    db.uk_twitterStatus.createIndex( { "timestamp_ms": 1 } )
+    db.uk_twitterStatus.createIndex( { coordinates: "2dsphere" } )
+    db.uk_twitterStatus.createIndex( { "language_detections.language": 1 } )
+
+    db.uk_twitterUser.createIndex( { "screen_name": 1}, { unique: true } )
 
 If the twitterUser index fails, run this command to remove duplicate entries:
 
