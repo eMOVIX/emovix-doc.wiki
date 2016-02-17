@@ -17,6 +17,9 @@ Remove all tweets with a specific language:
 
     db.twitterStatus.remove ( { "lang": "ja" } )
 
+Add a new Twitter user monitor:
+
+    db.twitterUserMonitor.insert( { "screen_name": "user", "enabled": true } )
 
 Remove specific fields from all the tweet documents:
 
