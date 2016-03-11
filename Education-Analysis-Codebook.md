@@ -61,6 +61,19 @@ mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: 
 mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*Reforma Laboral.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*iunida.*", $options: "i" } }, { "text": { $regex: ".*Izquierda Unida.*", $options: "i" } } ] } ] }' --out reforma-laboral_iu.csv --type csv --fields created_at,text
 ```
 
+#### AcuerdoReformas
+
+```
+mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*AcuerdoReformas.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*PP.*", $options: "i" } }, { "text": { $regex: ".*Partido Popular.*", $options: "i" } } ] } ] }' --out acuerdoreformas_pp.csv --type csv --fields created_at,text
+
+mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*AcuerdoReformas.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*PSOE.*", $options: "i" } }, { "text": { $regex: ".*Partido Socialista.*", $options: "i" } } ] } ] }' --out acuerdoreformas_psoe.csv --type csv --fields created_at,text
+
+mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*AcuerdoReformas.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*Cs.*", $options: "i" } }, { "text": { $regex: ".*Ciudadanos.*", $options: "i" } } ] } ] }' --out acuerdoreformas_cs.csv --type csv --fields created_at,text
+
+mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*AcuerdoReformas.*", $options: "i" } }, { "text": { $regex: ".*PODEMOS.*", $options: "i" } } ] }' --out acuerdoreformas_podemos.csv --type csv --fields created_at,text
+
+mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*AcuerdoReformas.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*iunida.*", $options: "i" } }, { "text": { $regex: ".*Izquierda Unida.*", $options: "i" } } ] } ] }' --out acuerdoreformas_iu.csv --type csv --fields created_at,text
+```
 #### Educación
 
 ```
