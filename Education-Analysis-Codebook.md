@@ -15,6 +15,13 @@ There are a total of 25 CSV files of filtered data. These files have been filter
 | PSOE | lomce_psoe.csv | ley-wert_psoe.csv | reforma-laboral_psoe.csv | acuerdoreformas_psoe.csv | educacion_psoe.csv |
 | Cs | lomce_cs.csv | ley-wert_cs.csv | reforma-laboral_cs.csv | acuerdoreformas_cs.csv | educacion_cs.csv |
 | PODEMOS | lomce_podemos.csv | ley-wert_podemos.csv | reforma-laboral_podemos.csv | acuerdoreformas_podemos.csv | educacion_podemos.csv |
+| IU | lomce_iu.csv | ley-wert_iu.csv | reforma-laboral_iu.csv | acuerdoreformas_iu.csv | educacion_iu.csv |
+
+### educacion_pp.csv
+
+```
+mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*Educación.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*PP.*", $options: "i" } }, { "text": { $regex: ".*Partido Popular.*", $options: "i" } } ] } ] }' --out educacion_pp.csv --type csv --fields created_at,text
+```
 
 Keyword list (case insensitive):
 
