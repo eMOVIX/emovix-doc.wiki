@@ -17,10 +17,18 @@ There are a total of 25 CSV files of filtered data. These files have been filter
 | PODEMOS | lomce_podemos.csv | ley-wert_podemos.csv | reforma-laboral_podemos.csv | acuerdoreformas_podemos.csv | educacion_podemos.csv |
 | IU | lomce_iu.csv | ley-wert_iu.csv | reforma-laboral_iu.csv | acuerdoreformas_iu.csv | educacion_iu.csv |
 
-### educacion_pp.csv
+### Database Queries
 
 ```
 mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*Educación.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*PP.*", $options: "i" } }, { "text": { $regex: ".*Partido Popular.*", $options: "i" } } ] } ] }' --out educacion_pp.csv --type csv --fields created_at,text
+
+mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*Educación.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*PSOE.*", $options: "i" } }, { "text": { $regex: ".*Partido Socialista.*", $options: "i" } } ] } ] }' --out educacion_psoe.csv --type csv --fields created_at,text
+
+mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*Educación.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*Cs.*", $options: "i" } }, { "text": { $regex: ".*Ciudadanos.*", $options: "i" } } ] } ] }' --out educacion_cs.csv --type csv --fields created_at,text
+
+mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*Educación.*", $options: "i" } }, { "text": { $regex: ".*PODEMOS.*", $options: "i" } } ] }' --out educacion_podemos.csv --type csv --fields created_at,text
+
+mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*Educación.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*iunida.*", $options: "i" } }, { "text": { $regex: ".*Izquierda Unida.*", $options: "i" } } ] } ] }' --out educacion_iu.csv --type csv --fields created_at,text
 ```
 
 Keyword list (case insensitive):
