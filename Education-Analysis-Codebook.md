@@ -87,3 +87,11 @@ mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: 
 
 mongoexport -d emovix -c edu_twitterStatus -q '{ "$and" : [ { "text": { $regex: ".*Educación.*", $options: "i" } }, { "$or": [ { "text": { $regex: ".*iunida.*", $options: "i" } }, { "text": { $regex: ".*Izquierda Unida.*", $options: "i" } } ] } ] }' --out educacion_iu.csv --type csv --fields created_at,text
 ```
+
+### Educación
+
+All tweets containing the "Educación" keyword.
+
+```
+mongoexport -d emovix -c edu_twitterStatus -q '{ "text" : { $regex: ".*Educación.*", $options: "i" } }' --out educacion.csv --type csv --fields text
+```
