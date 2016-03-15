@@ -9,6 +9,10 @@
     sudo mv /etc/localtime /etc/localtime.bak
     sudo ln -s /usr/share/zoneinfo/Europe/Madrid /etc/localtime
 
+### Add additional SWAP memory
+
+[how-to-add-swap-on-centos-7](https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-centos-7)
+
 ### Add a new user account (as root)
 
     sudo useradd emovix
