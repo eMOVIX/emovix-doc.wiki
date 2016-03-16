@@ -98,3 +98,108 @@ mongoexport -d emovix -c edu_twitterStatus -q '{ "text" : { $regex: ".*Educació
 
 Then, see which words are most used around the "Educación" keyword.
 
+```
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+import csv
+from collections import Counter
+from nltk.corpus import stopwords
+import re
+import string
+from collections import Counter
+import sys
+import locale
+
+locale.setlocale(locale.LC_ALL, 'es_ES')
+
+cachedStopWords = stopwords.words("spanish")
+pattern_stopwords = re.compile(r'\b(' + r'|'.join(stopwords.words('spanish')) + r')\b\s*')
+
+counts = Counter()
+
+def cleanTweet(text):
+    result = text
+    result = result.replace("ñ", "n")
+    result = result.replace(".", " ")
+    result = result.replace(",", " ")
+    result = result.replace("“", "")
+    result = result.replace("”", "")
+    result = result.replace("…", "")
+    result = result.replace("¿", "")
+    result = result.replace("«", "")
+    result = result.replace("»", "")
+    result = pattern_stopwords.sub('', result)
+    result = re.sub(r"(?:\@|https?\://)\S+", "", result)
+    result = ' '.join([w.lower().strip().rstrip(string.punctuation)\
+        .lstrip(string.punctuation).strip()\
+        for w in result.split()\
+        if w.strip().rstrip(string.punctuation).strip()])
+
+    return result
+
+if __name__ == "__main__":
+    f = open('education2.csv', 'rU') # opens the csv file
+    try:
+        reader = csv.reader(f)
+        for row in reader:
+            result = ""
+            if row:
+                result = cleanTweet(row[0])
+                counts.update(word for word in result.split())
+
+    finally:
+        f.close()
+
+    ignore = ['educación','rt','la','el','https','en','q','los','es','de',
+              'por','ser','d','ví','y','co','qué','un','con','a', '3', 'educaciÓn', 'que']
+
+    for word in list(counts):
+        if word in ignore:
+            del counts[word]
+
+    with sys.stdout as f:
+        total_word_count = sum(counts.values())
+
+        for word, count in counts.most_common(30):
+            f.write('{: < 6} {:<7.2%} {}\n'.format(count, count / float(total_word_count), word))
+
+        print "total"
+        print total_word_count
+```
+
+```
+22355 0.74%   más
+ 19359 0.64%   calidad
+ 18057 0.60%   física
+ 17711 0.59%   pública
+ 13307 0.44%   superior
+ 13096 0.44%   no
+ 13093 0.44%   si
+ 11553 0.38%   ninos
+ 9048  0.30%   anos
+ 8921  0.30%   hoy
+ 8284  0.28%   mejor
+ 8080  0.27%   país
+ 7704  0.26%   sexual
+ 7187  0.24%   mala
+ 7038  0.23%   mundo
+ 6968  0.23%   derecho
+ 6939  0.23%   está
+ 6752  0.22%   gobierno
+ 6580  0.22%   ministerio
+ 6513  0.22%   ley
+ 6477  0.22%   salud
+ 6282  0.21%   gracias
+ 6175  0.21%   clases
+ 6053  0.20%   docentes
+ 5993  0.20%   estudiantes
+ 5820  0.19%   hijos
+ 5766  0.19%   media
+ 5462  0.18%   escuelas
+ 5391  0.18%   maestros
+ 5335  0.18%   igualdad
+
+total
+3001528
+```
