@@ -1,5 +1,17 @@
 # MongoDB Useful Queries
 
+## Log Rotation
+
+MongoDB creates a log file under `/var/log/mongod/` that can get quite large. Log rotation allows to archive the current log file and start a new one. This way, the large file can be deleted or moved somewhere else.
+
+The following command can be executed from the mongo shell:
+
+```
+use admin
+db.runCommand( { logRotate : 1 } )
+```
+
+## Other queries
 Get all Tweets detected as Catalan:
 
     db.twitterStatus.find ( { "language_detections.language": "ca" } )
