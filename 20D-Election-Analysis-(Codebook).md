@@ -1,5 +1,56 @@
 # Electoral campaign
 
+## Used Filters
+
+List of all users, keywords and hashtags used as filters:
+
+```
+    # Global hashtags
+    "20D", "EleccionesGenerales2015", "Elecciones2015", "Elecciones20D", "#ElBipartidismoDebate", "#CaraACaraL6",
+    "#RescataMiVoto", "#NOalVotoRogado", "#ValoraTuVoto", "#VotoRogadoVotoRobado",
+    # Partido Popular
+    "Partido Popular", "PartidoPopular", "ppopular", "marianorajoy", u"#EspañaEnSerio", "#VotaPP", "@Sorayapp", "#PP",
+    "@mdcospedal", "pablocasado_", "#YoVotoPP", "#EmpleoEnSerio", "@NNGG_Es", "pablocasado_", "@AlfonsoAlonsoPP",
+    # PSOE
+    "PSOE", "PSC", "@socialistes_cat", "#FemForaRajoy", "#SomLaSolucio", "@carmechacon", "sanchezcastejon",
+    "#OrgulloSocialista", "#VOTAPSOE", "#PedroPresidente", u"#UnFuturoParaLaMayoría", "ElCambioqueUne",
+    # Ciudadanos-Partido de la Ciudadanía
+    "@GirautaOficial", "#AlbertRivera", "Albert_Rivera", "CiudadanosCs", "#RutaCiudadana", "#ConIlusion",
+    "@sdelcampocs", u"#Ilusión", "Ciudadanos", "@InesArrimadas", "#AlbertPresidente", "IlusionNaranja", u"IlusiónNaranja",
+    # Podemos
+    "#UNPAISCONTIGO", "ahorapodemos", "Pablo_Iglesias_", "@AdaColau", "@VickyRosell", "#LeyDeImpunidad", "#Podemos",
+    "Unpaiscontigo", u"Unpaíscontigo"
+    # Democràcia i llibertat
+    "ConvergenciaCAT", "@DemocratesCAT", "@reagrupament", "#possible", "@20dl_cat", "@joseprull", "@joanbague",
+    "@peresalo68", "@Ferran_Bel", "@franceschoms", "Artur Mas",
+    # ERC
+    "ERC", u"#SomRepública", "Esquerra_ERC", "@GabrielRufian", "@JoanTarda", "@junqueras", "@MartaRovira",
+    "catalunyasi", "RTmetropolitanTour",
+    # Euskal Herria Bildu
+    "ehbildu", "BilduErabakira", "@ehbildu_legebil",
+    # Unió
+    "unio_cat", "@DuranLleida", u"#Solucions!", "@Marti_Barbera", "@Ramon_Espadaler", "Duran", "DuranLleida",
+    # UPyD
+    "UPyD", "#VotaUPYD", u"#MásEspaña", "@Herzogoff", "@sryuriaguilar",
+    # Unidad Popular
+    "Unidad Popular", "Unidadpopular__", "IUnida", "agarzon", "IzquierdaUnida", "UnidadPopular20D",
+    # Partido Nacionalista Vasco
+    "eajpnv", "PNV", "Egibar",
+    # En Comú Podem
+    "EnComu_Podem",
+    # Nós-Candidatura Galega
+    "noscgalega", "coalicion",
+    # Coalición Canaria-Partido Nacionalista Canario
+    "TDCanarias",
+    # Compromís-Podemos-És el moment
+    "EsElMoment", u"#ÉsElMoment",
+    # Geroa Bai
+    "geroabai",
+    # En Marea
+    "En_Marea", "GZtenquestar",
+```
+
+## Results
 All tweets from Dec 4 00:00:00 until Dec 18 24:00:00:
 
     db.twitterStatus20D.count( { timestamp_ms: { $gte: "1449183600000", $lt: "1450479600000" } } )
