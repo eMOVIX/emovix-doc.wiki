@@ -12,6 +12,11 @@ db.runCommand( { logRotate : 1 } )
 ```
 
 ## Other queries
+
+Count all Tweets with language detections:
+
+    db.twitterStatus.count( { "language_detections.language": { $exists: true } } )
+
 Get all Tweets detected as Catalan:
 
     db.twitterStatus.find ( { "language_detections.language": "ca" } )
