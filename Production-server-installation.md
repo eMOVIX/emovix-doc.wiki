@@ -451,6 +451,14 @@ Fix:
     sudo service supervisord restart
 
 
+Experimental:
+
+```
+sudo touch /var/run/supervisor.sock
+sudo chmod 777 /var/run/supervisor.sock
+sudo service supervisord restart
+```
+
 # Install Nginx
 
     sudo yum install nginx
