@@ -95,8 +95,8 @@ The logs should give you a hint of what is going wrong. Probably it can be due t
     sudo tar zxvf server-jre-8u72-linux-x64.tar.gz
     sudo chown root:root -R jdk1.8.0_72/
     sudo rm server-jre-8u72-linux-x64.tar.gz
-    ln -s /usr/java/jdk1.8.0_72/ latest
-    ln -s /usr/java/latest default
+    sudo ln -s /usr/java/jdk1.8.0_72/ latest
+    sudo ln -s /usr/java/latest default
     sudo alternatives --install /usr/bin/java java /usr/java/default/bin/java 20000
     sudo alternatives --install /usr/bin/javac javac /usr/java/default/bin/javac 20000
     sudo alternatives --install /usr/bin/jar jar /usr/java/default/bin/jar 20000
