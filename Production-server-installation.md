@@ -113,7 +113,7 @@ The logs should give you a hint of what is going wrong. Probably it can be due t
     source ~/.bashrc
 
     cd /opt/apache-tomcat-8.0.35
-    ./bin/startup.sh
+    sudo ./bin/startup.sh
 
 ### Setup user accounts
 
