@@ -94,7 +94,7 @@ The logs should give you a hint of what is going wrong. Probably it can be due t
     "http://download.oracle.com/otn-pub/java/jdk/8u72-b15/server-jre-8u72-linux-x64.tar.gz"
     sudo tar zxvf server-jre-8u72-linux-x64.tar.gz
     sudo chown root:root -R jdk1.8.0_72/
-    sudo rm server-jre-8u66-linux-x64.tar.gz
+    sudo rm server-jre-8u72-linux-x64.tar.gz
     ln -s /usr/java/jdk1.8.0_72/ latest
     ln -s /usr/java/latest default
     sudo alternatives --install /usr/bin/java java /usr/java/default/bin/java 20000
