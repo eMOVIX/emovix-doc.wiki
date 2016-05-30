@@ -106,13 +106,13 @@ The logs should give you a hint of what is going wrong. Probably it can be due t
 ## Install Apache Tomcat 8
 
     cd /opt
-    sudo wget http://ftp.cixug.es/apache/tomcat/tomcat-9/v9.0.0.M1/bin/apache-tomcat-9.0.0.M1.tar.gz
-    sudo tar xzf apache-tomcat-8.0.26.tar.gz
+    sudo wget http://ftp.cixug.es/apache/tomcat/tomcat-8/v8.0.35/bin/apache-tomcat-8.0.35.tar.gz
+    sudo tar xzf apache-tomcat-8.0.35.tar.gz
 
-    echo "export CATALINA_HOME=\"/opt/apache-tomcat-8.0.26\"" >> ~/.bashrc
+    echo "export CATALINA_HOME=\"/opt/apache-tomcat-8.0.35\"" >> ~/.bashrc
     source ~/.bashrc
 
-    cd /opt/apache-tomcat-9.0.0.M1
+    cd /opt/apache-tomcat-8.0.35
     ./bin/startup.sh
 
 ### Setup user accounts
