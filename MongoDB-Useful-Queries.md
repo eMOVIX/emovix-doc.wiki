@@ -50,7 +50,7 @@ Update a specific field from a document:
 
 Find tweets between two dates ([here](http://www.ruddwire.com/handy-code/date-to-millisecond-calculators/) to convert to milliseconds):
 
-    db.twitterStatus.count( { timestamp_ms: { $gte: "1443337200000", $lt: "1443376800000" } })
+    db.twitterStatus.count( { timestamp_ms: { "$gte": "1443337200000", "$lt": "1443376800000" } })
 
 Insert the results of a query to a new collection:
 
