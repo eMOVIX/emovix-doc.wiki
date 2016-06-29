@@ -315,6 +315,8 @@ Edit config.json files with your data:
     sudo mkdir /etc/supervisord.d/
     sudo vim /etc/supervisord.conf
 
+Avoid the .sock error: http://superuser.com/questions/1069276/unix-var-run-supervisor-sock-no-such-file
+
 Add these lines at the end of the file:
 
     [include]
