@@ -315,7 +315,13 @@ Edit config.json files with your data:
     sudo mkdir /etc/supervisord.d/
     sudo vim /etc/supervisord.conf
 
-Avoid the .sock error: http://superuser.com/questions/1069276/unix-var-run-supervisor-sock-no-such-file
+Update the following lines of the ```/etc/supervisord.conf``` file ([source](http://superuser.com/questions/1069276/unix-var-run-supervisor-sock-no-such-file)):
+
+    [supervisorctl]
+    serverurl=unix:///var/run/supervisor.sock
+
+    [unix_http_server]
+    file=/var/run/supervisor.sock
 
 Add these lines at the end of the file:
 
