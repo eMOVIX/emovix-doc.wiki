@@ -14,6 +14,13 @@ All tweets from Jun 10 00:00:00 until Jun 24 24:00:00 containing the #26J hashta
 
 ## PP-related hashtags
 
+```
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#YoVotoPP.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#VotaPP.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#EmpleoEnSerio.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#PP.*", $options: "i" } } )
+```
+
 |Hashtag|Count	|
 |---	|---	|
 |#YoVotoPP||
@@ -21,3 +28,38 @@ All tweets from Jun 10 00:00:00 until Jun 24 24:00:00 containing the #26J hashta
 |#EmpleoEnSerio||
 |#PP||
 |**TOTAL:**||
+
+## PSOE-related hashtags
+
+|Hashtag|Count	|
+|---	|---	|
+|#PSOE||
+|#OrgulloSocialista||
+|#FemForaRajoy||
+|#SomLaSolucio||
+|#UnFuturoParaLaMayoría||
+|#ElCambioqueUne||
+|#VOTAPSOE||
+|#PedroPresidente||
+|**TOTAL:**||
+
+## Ciudadanos-related hashtags
+
+|Hashtag|Count	|
+|---	|---	|
+|#AlbertRivera||
+|#RutaCiudadana||
+|#ConIlusion||
+|#Ilusión||
+|#AlbertPresidente||
+|#IlusionNaranja||
+
+## Podemos-related hashtags
+
+|Hashtag|Count	|
+|---	|---	|
+|#UNPAISCONTIGO||
+|#LeyDeImpunidad||
+|#Podemos||
+|#Unpaiscontigo||
+|#Unpaíscontigo||
