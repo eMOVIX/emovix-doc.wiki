@@ -24,7 +24,7 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 |Hashtag|Count	|
 |---	|---	|
 |#YoVotoPP|857|
-|#VotaPP||
+|#VotaPP|49.358|
 |#EmpleoEnSerio||
 |#PP||
 |**TOTAL:**||
