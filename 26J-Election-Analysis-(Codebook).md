@@ -44,10 +44,10 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 
 |Hashtag|Count	|
 |---	|---	|
-|#PSOE||
-|#OrgulloSocialista||
-|#FemForaRajoy||
-|#SomLaSolucio||
+|#PSOE|51.804|
+|#OrgulloSocialista|6.920|
+|#FemForaRajoy|4|
+|#SomLaSolucio|0|
 |#UnFuturoParaLaMayoría||
 |#ElCambioqueUne||
 |#VOTAPSOE||
