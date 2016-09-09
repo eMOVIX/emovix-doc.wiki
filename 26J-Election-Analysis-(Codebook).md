@@ -48,10 +48,10 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 |#OrgulloSocialista|6.920|
 |#FemForaRajoy|4|
 |#SomLaSolucio|0|
-|#UnFuturoParaLaMayoría||
-|#ElCambioqueUne||
-|#VOTAPSOE||
-|#PedroPresidente||
+|#UnFuturoParaLaMayoría|5|
+|#ElCambioqueUne|64|
+|#VOTAPSOE|258868|
+|#PedroPresidente|2246|
 |**TOTAL:**||
 
 ## Ciudadanos-related hashtags
