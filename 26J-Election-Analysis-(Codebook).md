@@ -26,10 +26,21 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 |#YoVotoPP|857|
 |#VotaPP|49.358|
 |#EmpleoEnSerio|0|
-|#PP||
+|#PP|105.712|
 |**TOTAL:**||
 
 ## PSOE-related hashtags
+
+```
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#PSOE.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#OrgulloSocialista.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#FemForaRajoy.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#SomLaSolucio.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#UnFuturoParaLaMayoría.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#ElCambioqueUne.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#VOTAPSOE.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#PedroPresidente.*", $options: "i" } } )
+```
 
 |Hashtag|Count	|
 |---	|---	|
