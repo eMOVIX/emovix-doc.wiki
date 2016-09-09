@@ -56,6 +56,15 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 
 ## Ciudadanos-related hashtags
 
+```
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#AlbertRivera.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#RutaCiudadana.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#ConIlusion.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#Ilusión.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#AlbertPresidente.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#IlusionNaranja.*", $options: "i" } } )
+```
+
 |Hashtag|Count	|
 |---	|---	|
 |#AlbertRivera||
