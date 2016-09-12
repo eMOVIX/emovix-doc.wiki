@@ -4,13 +4,13 @@ All tweets from Jun 10 00:00:00 until Jun 24 24:00:00:
 
     db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" } } )
 
-**Result: 4.601.272**
+**Result: 4,601,272**
 
 All tweets from Jun 10 00:00:00 until Jun 24 24:00:00 containing the #26J hashtag:
 
     db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#26J.*", $options: "i" } } )
 
-**Result: 625.686**
+**Result: 625,686**
 
 ## PP-related hashtags
 
@@ -24,9 +24,9 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 |Hashtag|Count	|
 |---	|---	|
 |#YoVotoPP|857|
-|#VotaPP|49.358|
+|#VotaPP|49,358|
 |#EmpleoEnSerio|0|
-|#PP|105.712|
+|#PP|105,712|
 |**TOTAL:**||
 
 ## PSOE-related hashtags
@@ -44,14 +44,14 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 
 |Hashtag|Count	|
 |---	|---	|
-|#PSOE|51.804|
-|#OrgulloSocialista|6.920|
+|#PSOE|51,804|
+|#OrgulloSocialista|6,920|
 |#FemForaRajoy|4|
 |#SomLaSolucio|0|
 |#UnFuturoParaLaMayoría|5|
 |#ElCambioqueUne|64|
 |#VOTAPSOE|258868|
-|#PedroPresidente|2246|
+|#PedroPresidente|2,246|
 |**TOTAL:**||
 
 ## Ciudadanos-related hashtags
