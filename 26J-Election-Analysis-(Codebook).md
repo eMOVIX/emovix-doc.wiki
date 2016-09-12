@@ -1,3 +1,99 @@
+# Electoral campaign
+
+## Used Filters
+
+List of all users, keywords and hashtags used as filters:
+
+```
+# Global hashtags
+    "#26J",
+    "#Elecciones26j",
+    "#Elecciones2016",
+    "#Elecciones26J",
+    "#ReformaLaboral",
+    "#RescataMiVoto",
+    "#NOalVotoRogado",
+    "#ValoraTuVoto",
+    "#VotoRogado",
+    "#VotoRobado",
+    "#VotoRogadoVotoRobado",
+    "#MareaGranate",
+    # Partido Popular
+    "#PartidoPopular",
+    "#Afavor",
+    u"#BuenaGestión",
+    u"#EspañaEnSerio",
+    "#VotaPP",
+    "#PP",
+    "#YoVotoPP",
+    "#EmpleoEnSerio",
+    # PSOE
+    "#PSOE",
+    u"#LaHoraDelSí",
+    u"#UnSíPorElCambio",
+    u"#MotivosParaElSí",
+    "#PSC",
+    "#FemForaRajoy",
+    "#SomLaSolucio",
+    "#OrgulloSocialista",
+    "#VOTAPSOE",
+    "#PedroPresidente",
+    u"#UnFuturoParaLaMayoría",
+    "ElCambioqueUne",
+    # Ciudadanos-Partido de la Ciudadanía
+    "#AlbertRivera",
+    "#RutaCiudadana",
+    "#ConIlusion",
+    u"#Ilusión",
+    "#Ciudadanos",
+    "#AlbertPresidente",
+    "#IlusionNaranja",
+    u"#IlusiónNaranja",
+    # Podemos
+    "#Podemos",
+    "#UnidosPodemos",
+    "#UNPAISCONTIGO",
+    u"#Unpaíscontigo",
+    u"#TúHacesPodemos",
+    "#LeyDeImpunidad",
+    "#SumamosParaGanar",
+    u"#LaSonrisaDeUnPaís",
+    # Democràcia i llibertat
+    "@DemocratesCAT", "@reagrupament", "#possible", "@20dl_cat", "@joseprull", "@joanbague",
+    "@peresalo68", "@Ferran_Bel", "@franceschoms", "Artur Mas",
+    # ERC
+    "ERC", u"#SomRepública", "Esquerra_ERC", "@GabrielRufian", "@JoanTarda", "@junqueras", "@MartaRovira",
+    "catalunyasi", "RTmetropolitanTour",
+    # Euskal Herria Bildu
+    "ehbildu", "BilduErabakira", "@ehbildu_legebil",
+    # Unió
+    "unio_cat", "@DuranLleida", u"#Solucions!", "@Marti_Barbera", "@Ramon_Espadaler", "Duran", "DuranLleida",
+    # UPyD
+    "UPyD", "#VotaUPYD", u"#MásEspaña", "@Herzogoff", "@sryuriaguilar",
+    # Unidad Popular
+    "Unidad Popular", "Unidadpopular__", "IzquierdaUnida", "UnidadPopular20D",
+    # Partido Nacionalista Vasco
+    "eajpnv", "PNV", "Egibar",
+    # En Comú Podem
+    "EnComu_Podem",
+    # Nós-Candidatura Galega
+    "noscgalega", "coalicion",
+    # Coalición Canaria-Partido Nacionalista Canario
+    "TDCanarias",
+    # Compromís-Podemos-És el moment
+    "EsElMoment", u"#ÉsElMoment",
+    # Geroa Bai
+    "geroabai",
+    # En Marea
+    "En_Marea", "GZtenquestar",
+    # Education
+    u"#Educación",
+    "#Educacion",
+    "LOMCE",
+    "Empleo juvenil",
+    "Ley Wert"
+```
+
 ## Results
 
 All tweets from Jun 10 00:00:00 until Jun 24 24:00:00:
