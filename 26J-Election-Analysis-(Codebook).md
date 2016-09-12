@@ -123,7 +123,7 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 
 |Hashtag|Count	|
 |---	|---	|
-|#PartidoPopular||
+|#PartidoPopular|15,813|
 |#Afavor||
 |#BuenaGestión||
 |#EspañaEnSerio||
