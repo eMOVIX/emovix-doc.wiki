@@ -124,14 +124,14 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 |Hashtag|Count	|
 |---	|---	|
 |#PartidoPopular|15,813|
-|#Afavor||
-|#BuenaGestión||
-|#EspañaEnSerio||
+|#Afavor|299,861|
+|#BuenaGestión|41|
+|#EspañaEnSerio|1,197|
 |#YoVotoPP|857|
 |#VotaPP|49,358|
 |#EmpleoEnSerio|0|
 |#PP|105,712|
-|**TOTAL:**||
+|**TOTAL:**|472,839|
 
 
 ## PSOE-related hashtags
@@ -154,18 +154,18 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 |Hashtag|Count	|
 |---	|---	|
 |#PSOE|51,804|
-|#LaHoraDelSí||
-|#UnSíPorElCambio||
-|#MotivosParaElSí||
-|#PSC||
+|#LaHoraDelSí|93|
+|#UnSíPorElCambio|71,484|
+|#MotivosParaElSí|1,279|
+|#PSC|2,999|
 |#OrgulloSocialista|6,920|
 |#FemForaRajoy|4|
 |#SomLaSolucio|0|
 |#UnFuturoParaLaMayoría|5|
 |#ElCambioqueUne|64|
-|#VOTAPSOE|258868|
+|#VOTAPSOE|258,868|
 |#PedroPresidente|2,246|
-|**TOTAL:**||
+|**TOTAL:**|395,766|
 
 
 ## Ciudadanos-related hashtags
@@ -183,14 +183,15 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 
 |Hashtag|Count	|
 |---	|---	|
-|#Ciudadanos||
+|#Ciudadanos|26,271|
 |#AlbertRivera|3,972|
 |#RutaCiudadana|347|
 |#ConIlusion|106|
 |#Ilusión|2,316|
 |#AlbertPresidente|259|
 |#IlusionNaranja|468|
-|#IlusiónNaranja||
+|#IlusiónNaranja|404|
+|**TOTAL:**|34,143|
 
 ## Podemos-related hashtags
 
@@ -208,12 +209,13 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 
 |Hashtag|Count	|
 |---	|---	|
-|#UNPAISCONTIGO||
-|#LeyDeImpunidad||
-|#Podemos||
-|#Unpaiscontigo||
-|#Unpaíscontigo||
-|#UnidosPodemos||
-|#TúHacesPodemos||
-|#SumamosParaGanar||
-|#LaSonrisaDeUnPaís||
+|#UNPAISCONTIGO|96|
+|#LeyDeImpunidad|11|
+|#Podemos|51,287|
+|#Unpaiscontigo|96|
+|#Unpaíscontigo|1|
+|#UnidosPodemos|193,433|
+|#TúHacesPodemos|483|
+|#SumamosParaGanar|4,070|
+|#LaSonrisaDeUnPaís|38,061|
+|**TOTAL:**|287,538|
