@@ -219,3 +219,15 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 |#SumamosParaGanar|4,070|
 |#LaSonrisaDeUnPaís|38,061|
 |**TOTAL:**|287,538|
+
+## Social Movements-related hashtags
+
+```
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#RescataMiVoto.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#NOalVotoRogado.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#ValoraTuVoto.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#VotoRogado.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#VotoRobado.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#VotoRogadoVotoRobado.*", $options: "i" } } )
+db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#MareaGranate.*", $options: "i" } } )
+```
