@@ -231,3 +231,11 @@ db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "14668
 db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#VotoRogadoVotoRobado.*", $options: "i" } } )
 db.j26_twitterStatus.count( { timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" }, text: { $regex: ".*#MareaGranate.*", $options: "i" } } )
 ```
+
+
+
+## Export data
+
+```
+mongoexport --type=csv -d emovix -c j26_twitterStatus -f "timestamp_ms","text","coordinates.coordinates.0","coordinates.coordinates.1","place.country","user.screen_name" -o j26_coord.csv -q '{ timestamp_ms: { $gte: "1465509600000", $lt: "1466805600000" } }'
+```
