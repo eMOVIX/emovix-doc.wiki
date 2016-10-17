@@ -101,3 +101,21 @@ db.twitterStatus.aggregate(
   { $out: "twitterStatusIdentity" }
 ])
 ```
+
+db.twitterStatus.aggregate(
+[
+  { $match:
+    { "text":
+      { $in:
+        [
+          /.*MareaGranate.*/i, /.*ANCEngland.*/i, /.*EscociaGranate.*/i, /.*15mlondon.*/i, 
+          /.*.NoNosVamosPARIS*/i, /.*InjuveSpain.*/i, /.*juventudsin.*/i, 
+          /.*RescataMiVoto.*/i, /.*NOalVotoRogado.*/i, /.*ValoraTuVoto.*/i, 
+          /.*VotoRogadoVotoRobado.*/i, /.*TodoSobreMiVoto.*/i, /.*QueremosVotar.*/i, /.*VotoRogado.*/i, 
+          /.*SinCienciaNoHayFuturo.*/i, /.*QueremosVotar.*/i, /.*Somos2Millones.*/i
+        ]
+      }
+    }
+  },
+  { $out: "social_twitterStatus" }
+])
